@@ -1,0 +1,1 @@
+{"html":"<div class=\"box\"></div>","css":".box {\n  width: 56px; height: 56px; background: #2ab5cb; border-radius: 10px;\n  animation: spin 3s linear;\n}\n@keyframes spin { to { transform: rotate(1turn); } }\n@media (prefers-reduced-motion: reduce) { .box { animation: none; } }"}

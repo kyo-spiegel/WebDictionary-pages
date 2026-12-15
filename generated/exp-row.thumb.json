@@ -1,0 +1,1 @@
+{"html":"<div class=\"row\"><i></i><i></i><i></i></div>","css":".row { display: flex; gap: 10px; }\ni { width: 40px; height: 54px; background: #9063dc; border-radius: 8px; }\ni:nth-child(2) { opacity: .7; }\ni:last-child { opacity: .45; }"}

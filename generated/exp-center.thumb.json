@@ -1,0 +1,1 @@
+{"html":"<div class=\"frame\">\n  <div></div>\n</div>","css":".frame {\n  width: 154px;\n  height: 84px;\n  border: 2px dashed #87a8f5;\n  border-radius: 8px;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n}\n.frame div { width: 42px; height: 34px; background: #5583ed; border-radius: 6px; }"}
