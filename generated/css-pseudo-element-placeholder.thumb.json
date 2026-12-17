@@ -1,0 +1,1 @@
+{"html":"<label>名前 <input class=\"demo\" placeholder=\"例 山田\"></label>","css":"input {\n  width: 8rem;\n  font-size: 16px;\n}\n.demo::placeholder {\n  color: #09695d;\n}","preview":true}

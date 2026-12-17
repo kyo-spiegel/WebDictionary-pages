@@ -1,0 +1,1 @@
+{"html":"<div class=\"demo\"></div>","css":".demo {\n  width: min(72vw, 200px);\n  height: 86px;\n  background-color: #d6f4ee;\n  background-image: radial-gradient(circle, teal 0 6px, transparent 7px);\n  background-size: 24px 24px;\n}"}

@@ -1,0 +1,1 @@
+{"html":"<label>感想<textarea class=\"demo\" rows=\"3\" cols=\"14\"></textarea></label>","css":"textarea {\n  display: block;\n  overflow: auto;\n}\n.demo {\n  resize: vertical;\n}","preview":true}

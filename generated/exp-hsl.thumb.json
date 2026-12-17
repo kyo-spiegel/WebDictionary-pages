@@ -1,0 +1,1 @@
+{"html":"<div class=\"demo\"></div>","css":".demo {\n  width: min(75vw, 200px);\n  height: 86px;\n  background-color: hsl(180 65% 40%);\n}"}

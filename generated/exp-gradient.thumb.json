@@ -1,0 +1,1 @@
+{"html":"<div class=\"sky\"></div>","css":".sky {\n  width: 154px;\n  height: 82px;\n  border-radius: 12px;\n  background-color: #4b53d4;\n  background-image: linear-gradient(125deg, #4b53d4, #ff9b8c);\n}"}

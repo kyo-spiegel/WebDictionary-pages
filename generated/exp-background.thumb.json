@@ -1,0 +1,1 @@
+{"html":"<div class=\"demo\"></div>","css":".demo {\n  width: min(75vw, 200px);\n  height: 86px;\n  background: repeating-linear-gradient(45deg, teal 0 8px, #154664 8px 16px);\n}"}

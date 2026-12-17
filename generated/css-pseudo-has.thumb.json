@@ -1,0 +1,1 @@
+{"html":"<label class=\"demo\"><input type=\"checkbox\"> ギフト包装</label>","css":".demo {\n  padding: 8px;\n}\n.demo:has(input:checked) {\n  background-color: #09695d;\n  color: white;\n}","preview":true}

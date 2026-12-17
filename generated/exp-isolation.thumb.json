@@ -1,0 +1,1 @@
+{"html":"<div class=\"frame\"><div class=\"demo\"><b>Blend</b></div></div>","css":".frame {\n  width: min(80vw, 16rem);\n  position: relative;\n  height: 108px;\n  background: #fa9;\n}\nb {\n  display: inline-block;\n  padding: 20px;\n  background: cyan;\n  mix-blend-mode: multiply;\n}\n.demo {\n  isolation: isolate;\n}"}

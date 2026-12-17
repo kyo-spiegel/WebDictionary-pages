@@ -1,0 +1,1 @@
+{"html":"<p>今日は<ruby>快晴<rp>（</rp><rt>かいせい</rt><rp>）</rp></ruby>です。</p>","css":"p {\n  font-size: 1.6rem;\n}\nrt {\n  font-size: 0.5em;\n  color: teal;\n}"}

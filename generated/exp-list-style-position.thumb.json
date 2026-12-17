@@ -1,0 +1,1 @@
+{"html":"<ul class=\"demo\"><li>晴れたら海辺を散歩する</li><li>雨の日は読書</li></ul>","css":".demo {\n  width: 10em;\n  line-height: 1.5;\n  list-style-position: inside;\n}"}

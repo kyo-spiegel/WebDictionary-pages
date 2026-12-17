@@ -1,0 +1,1 @@
+{"html":"<div class=\"demo\"><button>保存</button> <button disabled>送信</button></div>","css":"button {\n  padding: 8px;\n}\nbutton:disabled {\n  opacity: 0.45;\n}","preview":true}

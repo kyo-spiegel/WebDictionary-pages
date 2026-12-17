@@ -1,0 +1,1 @@
+{"html":"<b class=\"demo\">➜</b>","css":".demo {\n  display: inline-block;\n  font-size: 38px;\n  color: teal;\n  rotate: 90deg;\n}"}

@@ -1,0 +1,1 @@
+{"html":"<label class=\"demo\">メール（必須）<input type=\"email\" required placeholder=\"name@example.org\"></label>","css":"input {\n  display: block;\n  padding: 6px;\n}\ninput:valid {\n  outline: 3px solid #09695d;\n}","preview":true}

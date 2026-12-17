@@ -1,0 +1,1 @@
+{"html":"<label class=\"gift\">\n  <input type=\"checkbox\" name=\"gift\" value=\"yes\" checked>\n  <span>包装を希望する</span>\n</label>","css":".gift {\n  display: inline-flex;\n  align-items: center;\n  gap: 6px;\n  font-size: 14px;\n}\n.gift input { accent-color: #186155; width: 18px; height: 18px; }\n.gift input:checked + span {\n  color: #186155;\n  font-weight: bold;\n}"}

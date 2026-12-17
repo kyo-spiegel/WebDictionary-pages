@@ -1,0 +1,1 @@
+{"html":"<ul class=\"demo\"><li class=\"new\">春</li><li class=\"skip\">夏</li><li>秋</li><li class=\"hot\">冬</li></ul>","css":"li {\n  padding: 3px 24px;\n}\nul {\n  margin: 0;\n}\nli:is(.new, .hot) {\n  background-color: #09695d;\n  color: white;\n}"}

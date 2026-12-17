@@ -1,0 +1,1 @@
+{"html":"<details><summary>☰ メニュー</summary><nav><a href='#news'>お知らせ</a><a href='#shops'>店舗案内</a></nav></details>","css":"summary {\n  cursor: pointer;\n  padding: 0.6em;\n  color: white;\n  background: #145e62;\n}\nnav {\n  display: flex;\n  flex-direction: column;\n  gap: 1em;\n  padding: 0.7em;\n  background: #e7f4f5;\n}\na {\n  color: #17465f;\n}"}

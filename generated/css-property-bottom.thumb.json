@@ -1,0 +1,1 @@
+{"html":"<div class=\"frame\"><b class=\"demo\">NEW</b></div>","css":".frame {\n  width: min(80vw, 16rem);\n  position: relative;\n  height: 108px;\n  background: #e2ebfa;\n}\n.demo {\n  position: absolute;\n  background: #10685f;\n  color: white;\n  padding: 6px;\n  right: 8px;\n  bottom: 0;\n}","preview":true}

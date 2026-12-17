@@ -1,0 +1,1 @@
+{"html":"<div>表面の裏側<div class=\"demo\">お知らせ</div></div>","css":".demo {\n  display: inline-block;\n  padding: 14px;\n  background: teal;\n  color: white;\n  border-radius: 6px;\n  transform: rotateY(180deg);\n  backface-visibility: hidden;\n}"}

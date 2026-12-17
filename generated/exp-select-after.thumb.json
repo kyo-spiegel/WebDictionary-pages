@@ -1,0 +1,1 @@
+{"html":"<h3 class=\"demo\">今月の特集</h3>","css":".demo {\n  margin: 0;\n  padding: 8px;\n}\n.demo::after {\n  content: \" →\";\n  color: #09695d;\n}"}

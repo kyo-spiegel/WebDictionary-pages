@@ -1,0 +1,1 @@
+{"html":"<label><input type=\"checkbox\" checked> <span>包装する</span></label>","css":"input:checked + span { color:#166653; font-weight:bold; }","preview":true}

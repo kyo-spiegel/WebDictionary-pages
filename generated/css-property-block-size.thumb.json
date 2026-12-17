@@ -1,0 +1,1 @@
+{"html":"<div class=\"demo\">短い文章の折り返しを確認します。</div>","css":".demo {\n  background: #d6f4ee;\n  color: #154b54;\n  block-size: 6rem;\n}","preview":true}

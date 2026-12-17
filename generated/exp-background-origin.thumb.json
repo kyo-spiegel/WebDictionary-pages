@@ -1,0 +1,1 @@
+{"html":"<div class=\"demo\"></div>","css":".demo {\n  width: 120px;\n  height: 50px;\n  padding: 18px;\n  border: 10px solid #6688aa44;\n  background-image: radial-gradient(circle, teal 0 6px, transparent 7px);\n  background-size: 32px 32px;\n  background-repeat: no-repeat;\n  outline: 1px dashed teal;\n  background-origin: content-box;\n}"}

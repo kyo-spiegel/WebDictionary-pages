@@ -1,0 +1,1 @@
+{"html":"<div class=\"row\"><span>A</span><span>B</span><span>C</span></div>","css":".row { display:grid; width:156px; gap:6px; text-align:center; grid-template-columns: 1fr 2fr 1fr; }\n.row span { padding: 7px; border-radius: 4px; color: white; background: #365ab4; }","preview":true}

@@ -1,0 +1,1 @@
+{"html":"<button type=\"button\" class=\"demo\">詳細を見る</button>","css":".demo {\n  display: inline-block;\n  padding: 14px;\n  background: teal;\n  color: white;\n  border-radius: 6px;\n  border: 0;\n}\n.demo:active {\n  transform: translateY(5px);\n}","preview":true}

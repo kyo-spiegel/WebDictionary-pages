@@ -1,0 +1,1 @@
+{"html":"<fieldset><legend>ご連絡方法</legend><label><input type='radio' name='contact' value='email' checked>メール</label><label><input type='radio' name='contact' value='tel'>電話</label></fieldset>","css":"fieldset {\n  border: 1px solid #9ab;\n  border-radius: 8px;\n}\ninput {\n  accent-color: teal;\n}"}

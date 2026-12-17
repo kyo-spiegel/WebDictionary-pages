@@ -1,0 +1,1 @@
+{"html":"<div class=\"demo\" tabindex=\"0\">第一章　森へ<br>第二章　山道<br>第三章　山頂<br>第四章　下山<br>第五章　温泉<br>第六章　帰宅</div>","css":".demo {\n  height: 4rem;\n  width: 10rem;\n  overflow: auto;\n  background-image: radial-gradient(\n    circle,\n    #ffc383 0 6px,\n    transparent 7px\n  );\n  background-size: 32px 32px;\n  background-attachment: local;\n}"}

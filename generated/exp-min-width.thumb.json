@@ -1,0 +1,1 @@
+{"html":"<button type=\"button\" class=\"demo\">詳細を見る</button>","css":".demo {\n  background: #d6f4ee;\n  color: #154b54;\n  border: 1px solid teal;\n  font: inherit;\n  min-width: 8rem;\n}"}

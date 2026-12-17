@@ -1,0 +1,1 @@
+{"html":"<div class=\"demo\">お知らせ</div>","css":".demo {\n  width: min(72vw, 200px);\n  height: 86px;\n  background-color: #d6f4ee;\n  background-image: radial-gradient(circle, teal 0 6px, transparent 7px);\n  background-size: 32px 32px;\n  background-repeat: no-repeat;\n  background-position: right bottom;\n}","preview":true}

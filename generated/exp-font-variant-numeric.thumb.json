@@ -1,0 +1,1 @@
+{"html":"<div class=\"demo\">¥ 1111<br>¥ 8888<br>¥ 2034</div>","css":".demo {\n  font:\n    22px Georgia,\n    serif;\n  font-variant-numeric: tabular-nums;\n}"}

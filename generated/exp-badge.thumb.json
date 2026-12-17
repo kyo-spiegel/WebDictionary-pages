@@ -1,0 +1,1 @@
+{"html":"<span class=\"label\">お知らせ</span>","css":".label {\n  display: inline-block;\n  color: #773e91;\n  background-color: #f4e5ff;\n  border: 1px solid currentColor;\n  padding: 6px 16px;\n  border-radius: 20px;\n  font-weight: bold;\n}"}

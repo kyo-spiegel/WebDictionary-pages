@@ -1,0 +1,1 @@
+{"html":"<div class=\"panel\">表示高さの半分</div>","css":".panel { height: 50dvh; display: grid; place-items: center; background: #c6e4fb; }","preview":true}

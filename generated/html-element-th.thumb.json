@@ -1,0 +1,1 @@
+{"html":"<table>\n  <caption>運行予定</caption>\n  <thead>\n    <tr><th scope=\"col\">路線</th><th scope=\"col\">発車</th></tr>\n  </thead>\n  <tbody>\n    <tr><th scope=\"row\">港行き</th><td>9:30</td></tr>\n  </tbody>\n</table>","css":"table { border-collapse: collapse; font-size:14px; }\nth, td { padding:4px 10px; border:1px solid #87b2b1; }\nth { background:#b6eee4; }","preview":true}

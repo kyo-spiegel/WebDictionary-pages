@@ -1,0 +1,1 @@
+{"html":"<div class=\"tile\">写真<span>NEW</span></div>","css":".tile { position:relative; width:125px; padding:16px 0; text-align:center; background:#cff1f6; }\n.tile span { position:absolute; right:3px; top:-8px; background:#ae3452; color:white; padding:3px; font-size:12px; }","preview":true}

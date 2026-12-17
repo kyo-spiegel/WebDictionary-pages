@@ -1,0 +1,1 @@
+{"html":"<div class=\"row\"><span>A</span><span>B</span><span>C</span></div>","css":".row { display:flex; gap:6px; align-items:center; }\n.row span:nth-child(2){font-size:28px}\n.row span { padding: 7px; border-radius: 4px; color: white; background: #365ab4; }","preview":true}

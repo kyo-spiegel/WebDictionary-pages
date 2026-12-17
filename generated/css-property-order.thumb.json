@@ -1,0 +1,1 @@
+{"html":"<div class=\"group\">\n  <b>A</b><b>B</b><b>C</b>\n</div>","css":".group {\n  display: flex;\n  width: min(90%, 260px);\n  gap: 6px;\n  background: #e1edff;\n  \n}\n.group b {\n  background: #3067b2;\n  color: white;\n  padding: 5px;\n  text-align: center;\n  border-radius: 4px;\n}\n.group b:nth-child(2) { background: #087968; order: -1; }","preview":true}

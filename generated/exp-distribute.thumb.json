@@ -1,0 +1,1 @@
+{"html":"<div class=\"steps\">\n  <b>1</b><b>2</b><b>3</b>\n</div>","css":".steps {\n  width: 88%;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 6px;\n  background: #d2e3ff;\n}\n.steps b {\n  text-align: center;\n  line-height: 32px;\n  width: 32px;\n  border-radius: 50%;\n  background: #2952a5;\n  color: white;\n}"}

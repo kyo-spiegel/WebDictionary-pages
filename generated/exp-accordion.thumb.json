@@ -1,0 +1,1 @@
+{"html":"<div><details name='faq'><summary>送料はいくらですか？</summary>全国一律500円です。</details><details name='faq'><summary>受取方法は？</summary>店頭でも受け取れます。</details></div>","css":"details {\n  width: min(80vw, 20rem);\n  padding: 8px;\n  border-bottom: 1px solid #9ab;\n}\nsummary {\n  cursor: pointer;\n  font-weight: 700;\n}\ndetails[open] summary {\n  color: teal;\n}"}

@@ -1,0 +1,1 @@
+{"html":"<div class=\"demo\">お知らせ</div>","css":".demo {\n  display: inline-block;\n  padding: 14px;\n  background: teal;\n  color: white;\n  border-radius: 6px;\n  transform: rotate(28deg);\n  transform-origin: left center;\n}"}

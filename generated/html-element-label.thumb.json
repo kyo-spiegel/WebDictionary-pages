@@ -1,0 +1,1 @@
+{"html":"<div>\n  <label for=\"city\">市区町村</label>\n  <input id=\"city\" type=\"text\">\n</div>","css":"input { display:block; margin-top:6px; width:130px; }","preview":true}

@@ -1,0 +1,1 @@
+{"html":"<h2 class=\"headline\">旅の記録</h2>","css":".headline {\n  margin: 0;\n  font-size: clamp(1rem, 0.75rem + 4vw, 3rem);\n  color: #284caf;\n}"}

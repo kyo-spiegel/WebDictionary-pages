@@ -1,0 +1,1 @@
+{"html":"<div class=\"page\">\n  <p class=\"column\">海辺の町を歩く。</p>\n</div>","css":".page {\n  width: 100%;\n  background: #c7def9;\n}\n.column {\n  width: 74%;\n  max-width: 260px;\n  margin: 0 auto;\n  background: white;\n  padding: 18px 0;\n  text-align: center;\n}"}

@@ -1,0 +1,1 @@
+{"html":"<div class=\"demo\"><b>朝の庭</b>鳥の声で目が覚めた。窓を開けて庭を見ると、青い花が風に揺れている。</div>","css":".demo {\n  width: min(86vw, 20rem);\n  line-height: 1.6;\n}\nb {\n  display: block;\n  color: teal;\n}\n.demo {\n  column-count: 2;\n}\n.demo b {\n  column-span: all;\n}","preview":true}

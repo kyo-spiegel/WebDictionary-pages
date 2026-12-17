@@ -1,0 +1,1 @@
+{"html":"<div class=\"demo\">お知らせ</div>","css":".demo {\n  width: 140px;\n  border: 5px solid teal;\n  padding: 16px;\n  background: #d6f4ee;\n  color: #154b54;\n  box-sizing: border-box;\n}","preview":true}

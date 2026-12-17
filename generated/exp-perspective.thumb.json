@@ -1,0 +1,1 @@
+{"html":"<div class=\"demo\"><b>Perspective</b></div>","css":".demo {\n  perspective: 180px;\n}\nb {\n  display: block;\n  transform: rotateY(45deg);\n  padding: 20px;\n  background: #d6f4ee;\n  color: #154b54;\n}\n.demo {\n  perspective: 120px;\n}"}

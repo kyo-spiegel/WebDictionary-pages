@@ -1,0 +1,1 @@
+{"html":"<p class=\"story\">窓辺に本を広げる。遠くで波の音が聞こえる。</p>","css":".story {\n  max-width: 11em;\n  margin: 0;\n  font-size: 16px;\n  line-height: 1.8;\n  letter-spacing: 0.08em;\n}"}

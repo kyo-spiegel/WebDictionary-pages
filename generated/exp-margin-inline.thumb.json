@@ -1,0 +1,1 @@
+{"html":"<div class=\"frame\"><div class=\"demo\">お知らせ</div></div>","css":".frame {\n  width: min(80vw, 16rem);\n  position: relative;\n  height: 108px;\n  background: #e2ebfa;\n}\n.demo {\n  width: 6rem;\n  background: #d6f4ee;\n  color: #154b54;\n  margin-inline: auto;\n}"}

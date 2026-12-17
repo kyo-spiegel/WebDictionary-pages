@@ -1,0 +1,1 @@
+{"html":"<div class=\"parent\">\n  <div class=\"child\">本文</div>\n</div>","css":".parent {\n  display: grid;\n  background: #b4d6ff;\n}\n.child {\n  background: white;\n  border: 2px solid #3675bf;\n  padding: 14px;\n  margin: 16px;\n}"}

@@ -1,0 +1,1 @@
+{"html":"<p class=\"title\">週末に訪ねたい海辺の小さな図書室</p>","css":".title {\n  width: 160px;\n  max-width: 90vw;\n  margin: 0;\n  white-space: nowrap;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  font-weight: bold;\n}"}

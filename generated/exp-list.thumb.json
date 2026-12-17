@@ -1,0 +1,1 @@
+{"html":"<ul class=\"items\">\n  <li>マグカップ</li>\n  <li>コーヒー豆</li>\n  <li>ミル</li>\n</ul>","css":".items {\n  margin: 0;\n  padding-left: 2em;\n  line-height: 1.8;\n  list-style-type: square;\n}"}

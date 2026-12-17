@@ -1,0 +1,1 @@
+{"html":"<div>第<span class=\"demo\">12</span>回</div>","css":"div {\n  writing-mode: vertical-rl;\n  font-size: 20px;\n}\n.demo {\n  text-combine-upright: all;\n}"}

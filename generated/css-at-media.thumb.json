@@ -1,0 +1,1 @@
+{"html":"<b>画面幅で色が変化</b>","css":"b { color:#963232; }\n@media (min-width: 480px) { b { color:#146e5d; } }","preview":true}

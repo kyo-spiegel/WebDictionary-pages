@@ -1,0 +1,1 @@
+{"html":"<div><p>朝の海</p><p class=\"demo\">昼の海</p><p>夕方の海</p></div>","css":"p {\n  margin: 0;\n  background: #d6f4ee;\n  color: #154b54;\n}\n.demo {\n  margin-block: 1em;\n}","preview":true}

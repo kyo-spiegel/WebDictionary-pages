@@ -1,0 +1,1 @@
+{"html":"<div class=\"demo\">表紙</div>","css":".demo {\n  width: 110px;\n  display: grid;\n  place-items: center;\n  background: #d6f4ee;\n  color: #154b54;\n  aspect-ratio: 16/9;\n}","preview":true}

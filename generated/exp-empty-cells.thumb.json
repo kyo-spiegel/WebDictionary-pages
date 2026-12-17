@@ -1,0 +1,1 @@
+{"html":"<table class=\"demo\"><caption>メニュー</caption><tbody><tr><th>季節の紅茶</th><td>500円</td></tr><tr><th>水</th><td></td></tr></tbody></table>","css":"table {\n  width: min(80vw, 14rem);\n  border-collapse: separate;\n}\nth,\ntd {\n  border: 1px solid teal;\n  padding: 4px;\n}\n.demo {\n  empty-cells: hide;\n}"}
